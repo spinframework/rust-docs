@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"fn":["hex_digest_from_bytes","hex_digest_from_file"]};
+window.SIDEBAR_ITEMS = {"struct":["ContentDigest"]};
