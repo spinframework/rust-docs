@@ -82,7 +82,7 @@
 <a href=#82 id=82 data-nosnippet>82</a>                    .as_str()
 <a href=#83 id=83 data-nosnippet>83</a>                    .try_into()
 <a href=#84 id=84 data-nosnippet>84</a>                    .context(<span class="string">"invalid locked app layer digest"</span>)<span class="question-mark">?</span>;
-<a href=#85 id=85 data-nosnippet>85</a>                <span class="kw">let </span>wasm_path = cache.wasm_path(<span class="kw-2">&amp;</span>digest);
+<a href=#85 id=85 data-nosnippet>85</a>                <span class="kw">let </span>wasm_path = cache.wasm_file(<span class="kw-2">&amp;</span>digest)<span class="question-mark">?</span>;
 <a href=#86 id=86 data-nosnippet>86</a>                <span class="prelude-val">Ok</span>(ExecutableArtifact::Package(wasm_path))
 <a href=#87 id=87 data-nosnippet>87</a>            }
 <a href=#88 id=88 data-nosnippet>88</a>        }
